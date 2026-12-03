@@ -487,7 +487,13 @@
         "nombreApp": "OpenEMU",
         "logoApp": "OpenEMU",
         "linkApp": "https://openemu.org",
-        "descripApp": ""
+        "descripApp": "Emulador de juegos retro para macOS que soporta múltiples consolas y sistemas de juego."
+      },
+      {
+        "nombreApp": "PSP CSO Converter",
+        "logoApp": "PSP CSO Converter",
+        "linkApp": "https://github.com/SpaceChuck/PSP-CSO-Converter",
+        "descripApp": "Convertidor de archivos ISO a CSO para juegos de PSP."
       }
     ]
   },
